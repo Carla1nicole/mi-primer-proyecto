@@ -1,2 +1,4 @@
 hola mundo 
-Este es mi primer proyecto 
+Este es mi primer proyecto
+Estoy aprendiendo git
+13/03/2026 
